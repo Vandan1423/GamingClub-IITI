@@ -1,0 +1,157 @@
+.cards {
+    background-color: black;
+    height: 99.69%;
+}
+.Heading-cards {
+    font-family: "Audiowide", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    color: var(--primary-color);
+    text-align: center;
+    margin-bottom: 2.969%;
+    padding-top: 50px;
+    font-size: 5rem;
+}
+.card-container {
+    position: relative;
+    overflow: hidden;
+}
+.flex {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    padding-top: 1.969%;
+    padding-bottom: 2.869%;
+}
+.card {
+    cursor: pointer;
+    position: relative;
+    width: 290.69px;
+    height: 420.69px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: 1.2s;
+    padding-left: 7.69px;
+    padding-right: 7.69px;
+    overflow: hidden;
+}
+.card::before {
+    content: "";
+    position: absolute;
+    width: 120%;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    height: 0px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+    z-index: 2;
+    opacity: 1;
+}
+.card:hover .bg::after {
+    transform: translateX(0);
+}
+
+.card:hover .card-img {
+    opacity: 0;
+    transition: opacity 0.2s ease-in-out 0.35s;
+}
+.card:hover .content {
+    opacity: 1;
+    transition: opacity 0.55s ease-in-out 0.7s;
+}
+.card:hover .info {
+    font-family: "roboto", sans-serif;
+    color: white;
+    font-size: 16.69px;
+}
+.card:hover .heading {
+    text-align: center;
+    font-family: "dosis";
+    font-size: 41px;
+    text-transform: capitalize;
+    color: white;
+    margin-bottom: 29.69px;
+}
+.bg {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: transparent;
+    overflow: hidden;
+}
+.bg::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: #033541;
+    clip-path: polygon(0 0, 85% 0, 100% 15%, 100% 100%, 15% 100%, 0 85%);
+    transition: transform 0.65s ease-in-out, clip-path 0.65s ease-in-out;
+    transform: translateX(-100%);
+    z-index: 3.5;
+}
+.card-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: opacity 0.8s ease-in-out;
+}
+.content {
+    position: relative;
+    z-index: 1;
+    height: 69vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 0 20px;
+}
+.content {
+    position: relative;
+    opacity: 0;
+    transition: opacity 0.7s ease-in-out;
+}
+.heading {
+    text-align: center;
+    font-family: "dosis";
+    font-size: 36.69px;
+    text-transform: capitalize;
+    color: white;
+    margin-bottom: 16.69px;
+}
+.info {
+    font-family: "roboto", sans-serif;
+    color: white;
+    text-align: center;
+    line-height: 19.69px;
+}
+.navigation-buttons {
+    display: flex;
+    justify-content: center;
+    margin-top: 19.69px;
+    padding-bottom: 38.69px;
+}
+.nav-btn {
+    background-color: transparent;
+    border: 2px solid var(--primary-color);
+    color: var(--primary-color);
+    padding: 10px 20px;
+    margin: 0 10px;
+    cursor: pointer;
+    font-family: "Orbitron", sans-serif;
+    font-size: 1em;
+    transition: all 0.3s ease;
+    border-radius: 0;
+}
+.nav-btn:hover {
+    background-color: var(--primary-color);
+    color: black;
+}
+.nav-btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}

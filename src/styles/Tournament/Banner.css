@@ -1,0 +1,178 @@
+.banner {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    overflow-x: hidden;
+}
+.slider .slide {
+    position: absolute;
+    width: 100%;
+    height: 100vh;
+}
+.slide img {
+    position: absolute;
+    object-fit: cover;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    opacity: 0;
+    z-index: -1;
+    transition: 0.3 ease;
+}
+.slide.active img {
+    z-index: 0;
+    opacity: 1;
+}
+.slide .left-info {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 50%;
+    height: 100%;
+    transform: translateX(-100%);
+    transition: 0s;
+}
+
+.slide.active .left-info {
+    transform: translateX(0);
+    z-index: 1;
+    transition: 1s ease;
+}
+.left-info .penetrte-blur {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(2px);
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+.penetrte-blur h1 {
+    font-family: "Orbitron", sans-serif;
+    font-size: 140px;
+    color: #00ffff;
+    text-shadow: 0 0 10px rgba(0, 0, 0, 5);
+}
+
+.slide.active .left-info .content {
+    width: 600px;
+    height: 215px;
+    position: absolute;
+    bottom: 8%;
+    left: 10%;
+    color: #00ffff;
+    opacity: 1;
+    text-align: start;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+}
+.slide.active .content h3 {
+    font-size: 27px;
+    font-weight: 900;
+    letter-spacing: 0.1px;
+}
+
+.slide.active .content p {
+    font-size: 16.3px;
+    margin: 10px 0 1.5rem;
+    font-weight: 200;
+}
+.slide.active .content .btn {
+    display: inline-block;
+    padding: 0.6rem 1rem;
+    background: #fff;
+    border: 1.4px solid white;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    font-size: 1.3rem;
+    color: black;
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.5s ease;
+}
+.slide.active .content .btn:hover {
+    background: transparent;
+    color: #00ffff;
+}
+.slide .right-info {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 50%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    transform: translateX(100%);
+    transition: 0s;
+}
+.slide.active .right-info {
+    transform: translateX(0);
+    z-index: 1;
+    transition: 1s ease;
+}
+
+.right-info h1 {
+    font-size: 140px;
+    font-family: "Orbitron", sans-serif;
+    color: #00ffff;
+}
+.right-info h3 {
+    position: absolute;
+    font-size: 65px;
+    color: #00ffff;
+    text-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+    transform: translateY(190%);
+    margin-left: 1.3rem;
+}
+.navigation {
+    position: absolute;
+    bottom: 8%;
+    right: 5%;
+    z-index: 99;
+}
+
+.navigation span {
+    display: inline-flex;
+    width: 3.7rem;
+    height: 3.7rem;
+    background: #fff;
+    border: 1.8px solid #fff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+    cursor: pointer;
+    margin-left: 2.5rem;
+    border-radius: 6px;
+    align-items: center;
+    justify-content: center;
+}
+.navigation span:nth-child(1) {
+    background: transparent;
+}
+.navigation span:nth-child(1):hover {
+    background: #fff;
+}
+.navigation span:nth-child(2) {
+    background: #fff;
+}
+.navigation span:nth-child(2):hover {
+    background: transparent;
+}
+.navigation span i {
+    color: #444;
+    transition: all 0.5s ease;
+}
+
+.navigation span:nth-child(1) i {
+    color: #00ffff;
+}
+.navigation span:nth-child(1):hover i {
+    color: #444;
+}
+.navigation span:nth-child(2) i {
+    color: #444;
+}
+.navigation span:nth-child(2):hover i {
+    color: #00ffff;
+}
